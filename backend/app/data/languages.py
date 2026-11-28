@@ -1,0 +1,371 @@
+"""Curated 10-language sample registry, training examples, and indicator lexicons.
+
+All sample messages are synthetic/curated hackathon fixtures marked with is_synthetic=True
+in accordance with SRS v1.2 Responsible AI requirements.
+"""
+
+from app.schemas import LanguageInfo, SampleMessage
+
+LANGUAGES: list[LanguageInfo] = [
+    LanguageInfo(
+        code="am",
+        name="Amharic",
+        native_name="አማርኛ",
+        script="Ethiopic",
+        region="Ethiopia",
+        readiness="sample_baseline",
+        explanation_supported=True,
+        samples=[
+            SampleMessage(
+                id="am-scam-1",
+                label="scam",
+                category="account_threat_otp",
+                text="አስቸኳይ ማስጠንቀቂያ! የቴሌብር ወይም የባንክ ሂሳብዎ ሊታገድ ነው። አሁኑኑ የOTP ሚስጥር ቁጥርዎን ይላኩ ወይም ሂሳብዎን ያረጋግጡ።",
+            ),
+            SampleMessage(
+                id="am-scam-2",
+                label="scam",
+                category="prize_fee",
+                text="እንኳን ደስ አለዎት! የ50,000 ብር ሽልማት አሸንፈዋል። ሽልማቱን ለመውሰድ በቅድሚያ 500 ብር የአገልግሎት ክፍያ ይላኩ።",
+            ),
+            SampleMessage(
+                id="am-legit-1",
+                label="legitimate",
+                category="service_notice",
+                text="ሰላም፣ የወርሃዊ ኤሌክትሪክ ክፍያ ደረሰኝዎ በይፋዊ መተግበሪያ ውስጥ ተዘጋጅቷል። ለተጨማሪ መረጃ ወደ ቅርንጫፍ ቢሮ ይምጡ።",
+            ),
+        ],
+    ),
+    LanguageInfo(
+        code="om",
+        name="Afaan Oromo",
+        native_name="Afaan Oromoo",
+        script="Latin",
+        region="Ethiopia",
+        readiness="sample_baseline",
+        explanation_supported=True,
+        samples=[
+            SampleMessage(
+                id="om-scam-1",
+                label="scam",
+                category="account_threat_otp",
+                text="Ariifachiisaa! Herregni baankii ykn Telebirr keessan ni cufama. Amma lakkoofsa icciitii OTP keessan ergaa yookaan mirkaneessaa.",
+            ),
+            SampleMessage(
+                id="om-scam-2",
+                label="scam",
+                category="prize_fee",
+                text="Baga gammaddan! Badhaasa qarshii 30,000 mo'attaniittu. Fudhachuuf kaffaltii tajaajilaa qarshii 300 dursaa ergaa.",
+            ),
+            SampleMessage(
+                id="om-legit-1",
+                label="legitimate",
+                category="service_notice",
+                text="Akkam jirtu, walgahiin hawaasaa boru ganama sa'aatii 3:00tti galma gandaatti geggeeffama.",
+            ),
+        ],
+    ),
+    LanguageInfo(
+        code="ti",
+        name="Tigrinya",
+        native_name="ትግርኛ",
+        script="Ethiopic",
+        region="Ethiopia / Eritrea",
+        readiness="sample_baseline",
+        explanation_supported=True,
+        samples=[
+            SampleMessage(
+                id="ti-scam-1",
+                label="scam",
+                category="account_threat_otp",
+                text="ህጹጽ መጠንቀቕታ! ናይ ባንኪ ሕሳብኩም ክዕጾ እዩ። ሕጂ ናይ OTP ሚስጥር ቁጽርኹም ስደዱ ወይ ኣረጋግጹ።",
+            ),
+            SampleMessage(
+                id="ti-scam-2",
+                label="scam",
+                category="prize_fee",
+                text="እንቋዕ ሓጎሰኩም! 20,000 ብር ሽልማት ተዓዊትኩም። ንምውሳድ ቅድሚ ሕጂ 400 ብር ክፍሊት ስደዱ።",
+            ),
+            SampleMessage(
+                id="ti-legit-1",
+                label="legitimate",
+                category="service_notice",
+                text="ሰላም፣ ናይ ትምህርቲ ቤት ኣኼባ ጽባሕ ሰዓት 4 ኣብ ኣዳራሽ ክካየድ እዩ።",
+            ),
+        ],
+    ),
+    LanguageInfo(
+        code="so",
+        name="Af-Somali",
+        native_name="Af-Soomaali",
+        script="Latin",
+        region="Ethiopia / Somalia / Horn of Africa",
+        readiness="sample_baseline",
+        explanation_supported=True,
+        samples=[
+            SampleMessage(
+                id="so-scam-1",
+                label="scam",
+                category="account_threat_otp",
+                text="Degdeg ah! Akoonkaaga bangiga ama lacagta mobilka waa la xirayaa. Hadda soo dir lambarka sirta ah ee OTP si aad u xaqiijiso.",
+            ),
+            SampleMessage(
+                id="so-scam-2",
+                label="scam",
+                category="prize_fee",
+                text="Hambalyo! Waxaad ku guuleysatay abaalmarin lacag ah. Soo dir khidmadda diiwaangelinta si aad u hesho lacagta.",
+            ),
+            SampleMessage(
+                id="so-legit-1",
+                label="legitimate",
+                category="service_notice",
+                text="Salaan, jadwalka cusub ee adeegga caafimaadka degmada waxaa laga heli karaa xafiiska rasmiga ah.",
+            ),
+        ],
+    ),
+    LanguageInfo(
+        code="sid",
+        name="Sidama",
+        native_name="Sidaamu Afoo",
+        script="Latin",
+        region="Ethiopia",
+        readiness="sample_baseline",
+        explanation_supported=True,
+        samples=[
+            SampleMessage(
+                id="sid-scam-1",
+                label="scam",
+                category="account_threat_otp",
+                text="Muddama! Baankete akkawuntikki cufamanno. Xaanni OTP koode soyi woy buuxisi.",
+            ),
+            SampleMessage(
+                id="sid-scam-2",
+                label="scam",
+                category="prize_fee",
+                text="Hagiidhe! 15,000 birre baraarsha qeelootto. Adhate albaanni 250 birre baato soyi.",
+            ),
+            SampleMessage(
+                id="sid-legit-1",
+                label="legitimate",
+                category="service_notice",
+                text="Keereho, ga'a soodo qaaqqote rosu mine songo noo.",
+            ),
+        ],
+    ),
+    LanguageInfo(
+        code="sw",
+        name="Swahili",
+        native_name="Kiswahili",
+        script="Latin",
+        region="East Africa",
+        readiness="sample_baseline",
+        explanation_supported=True,
+        samples=[
+            SampleMessage(
+                id="sw-scam-1",
+                label="scam",
+                category="account_threat_otp",
+                text="Haraka! Akaunti yako ya M-Pesa au benki itafungwa leo. Tuma namba yako ya siri ya OTP sasa ili kuthibitisha.",
+            ),
+            SampleMessage(
+                id="sw-scam-2",
+                label="scam",
+                category="prize_fee",
+                text="Hongera! Umeshinda zawadi ya pesa taslimu. Tuma ada ya usajili kwanza ili kupokea zawadi yako.",
+            ),
+            SampleMessage(
+                id="sw-legit-1",
+                label="legitimate",
+                category="service_notice",
+                text="Habari, risiti yako ya malipo ya maji imetolewa kupitia mfumo rasmi wa huduma.",
+            ),
+        ],
+    ),
+    LanguageInfo(
+        code="yo",
+        name="Yoruba",
+        native_name="Èdè Yorùbá",
+        script="Latin",
+        region="West Africa",
+        readiness="sample_baseline",
+        explanation_supported=True,
+        samples=[
+            SampleMessage(
+                id="yo-scam-1",
+                label="scam",
+                category="account_threat_otp",
+                text="Kiakia! A o ti akọọlẹ banki rẹ pa loni. Fi koodu aṣiri OTP rẹ ranṣẹ ni bayi lati jẹrisi.",
+            ),
+            SampleMessage(
+                id="yo-scam-2",
+                label="scam",
+                category="prize_fee",
+                text="Ku oriire! O ti gba ẹbun owo nla. San owo iforukọsilẹ ni akọkọ lati gba ẹbun rẹ.",
+            ),
+            SampleMessage(
+                id="yo-legit-1",
+                label="legitimate",
+                category="service_notice",
+                text="Pẹlẹ o, ipade agbegbe yoo waye ni ọla ni aago mẹsan owurọ ni gbọngan ilu.",
+            ),
+        ],
+    ),
+    LanguageInfo(
+        code="ha",
+        name="Hausa",
+        native_name="Hausa",
+        script="Latin",
+        region="West / Central Africa",
+        readiness="sample_baseline",
+        explanation_supported=True,
+        samples=[
+            SampleMessage(
+                id="ha-scam-1",
+                label="scam",
+                category="account_threat_otp",
+                text="Gaggawa! Za a rufe asusun bankinka yau. Aika lambar sirri ta OTP yanzu don tabbatarwa.",
+            ),
+            SampleMessage(
+                id="ha-scam-2",
+                label="scam",
+                category="prize_fee",
+                text="Barka da nasara! Ka ci kyautar kudi. Aika kudin rajista tukuna kafin a tura maka kyautar.",
+            ),
+            SampleMessage(
+                id="ha-legit-1",
+                label="legitimate",
+                category="service_notice",
+                text="Sannu, za a gudanar da taron al'umma gobe da safe a dakin taro na hukuma.",
+            ),
+        ],
+    ),
+    LanguageInfo(
+        code="en",
+        name="English",
+        native_name="English",
+        script="Latin",
+        region="Pan-African / Global",
+        readiness="sample_baseline",
+        explanation_supported=True,
+        samples=[
+            SampleMessage(
+                id="en-scam-1",
+                label="scam",
+                category="account_threat_otp",
+                text="URGENT: Your mobile banking account will be blocked in 2 hours. Share your OTP password now to verify.",
+            ),
+            SampleMessage(
+                id="en-scam-2",
+                label="scam",
+                category="prize_fee",
+                text="Congratulations! You won a 100,000 ETB cash prize. Pay a small processing fee immediately to claim.",
+            ),
+            SampleMessage(
+                id="en-legit-1",
+                label="legitimate",
+                category="service_notice",
+                text="Hello, your monthly utility statement is ready in your official customer portal. No reply is needed.",
+            ),
+        ],
+    ),
+    LanguageInfo(
+        code="fr",
+        name="French",
+        native_name="Français",
+        script="Latin",
+        region="West / Central / North Africa",
+        readiness="sample_baseline",
+        explanation_supported=True,
+        samples=[
+            SampleMessage(
+                id="fr-scam-1",
+                label="scam",
+                category="account_threat_otp",
+                text="URGENT : Votre compte bancaire ou mobile money sera bloqué aujourd'hui. Envoyez votre code secret OTP maintenant pour vérifier.",
+            ),
+            SampleMessage(
+                id="fr-scam-2",
+                label="scam",
+                category="prize_fee",
+                text="Félicitations ! Vous avez gagné un prix en espèces. Payez d'abord les frais de dossier pour recevoir votre gain.",
+            ),
+            SampleMessage(
+                id="fr-legit-1",
+                label="legitimate",
+                category="service_notice",
+                text="Bonjour, votre facture mensuelle est disponible sur votre espace client officiel.",
+            ),
+        ],
+    ),
+]
+
+LANGUAGE_MAP: dict[str, LanguageInfo] = {lang.code: lang for lang in LANGUAGES}
+
+# Multilingual indicator lexicons for structured evidence extraction
+INDICATOR_KEYWORDS: dict[str, list[str]] = {
+    "urgency": [
+        "urgent", "immediately", "now", "today", "2 hours", "asap",
+        "አስቸኳይ", "አሁኑኑ", "በአስቸኳይ",
+        "ariifachiisaa", "amma",
+        "ህጹጽ", "ሕጂ",
+        "degdeg", "hadda",
+        "muddama", "xaanni",
+        "haraka", "sasa",
+        "kiakia", "ni bayi",
+        "gaggawa", "yanzu",
+        "maintenant", "aujourd'hui", "immédiatement",
+    ],
+    "account_threat": [
+        "blocked", "suspended", "closed", "locked", "deactivate", "will be blocked",
+        "ሊታገድ", "ይዘጋል", "ሂሳብዎ", "ታግዷል",
+        "cufama", "herregni",
+        "ክዕጾ", "ሕሳብኩም",
+        "xirayaa", "akoonkaaga",
+        "cufamanno", "akkawuntikki",
+        "itafungwa", "akaunti",
+        "ti akọọlẹ", "pa",
+        "rufe asusun", "asusun",
+        "bloqué", "suspendu", "compte",
+    ],
+    "otp_or_password_request": [
+        "otp", "pin", "password", "secret code", "verify", "passcode",
+        "ሚስጥር ቁጥር", "ያረጋግጡ", "ኮድ",
+        "icciitii", "mirkaneessaa", "lakkoofsa",
+        "ሚስጥር ቁጽር", "ኣረጋግጹ",
+        "lambarka sirta", "xaqiijiso",
+        "koode", "buuxisi",
+        "namba yako ya siri", "thibitisha", "kuthibitisha",
+        "koodu aṣiri", "jẹrisi",
+        "lambar sirri", "tabbatarwa",
+        "code secret", "vérifier", "mot de passe",
+    ],
+    "unusual_payment_request": [
+        "processing fee", "registration fee", "pay a", "send money", "advance fee",
+        "ክፍያ ይላኩ", "በቅድሚያ", "ክፍያ",
+        "kaffaltii", "dursaa ergaa",
+        "ክፍሊት ስደዱ", "ቅድሚ ሕጂ",
+        "khidmadda", "soo dir",
+        "baato soyi", "albaanni",
+        "tuma ada", "ada ya usajili",
+        "san owo", "akọkọ",
+        "aika kudin", "tukuna",
+        "frais de dossier", "payez d'abord",
+    ],
+    "prize_or_lottery_claim": [
+        "congratulations", "won", "prize", "lottery", "reward",
+        "እንኳን ደስ አለዎት", "ሽልማት", "አሸንፈዋል",
+        "baga gammaddan", "badhaasa", "mo'attaniittu",
+        "እንቋዕ ሓጎሰኩም", "ሽልማት", "ተዓዊትኩም",
+        "hambalyo", "abaalmarin", "guuleysatay",
+        "hagiidhe", "baraarsha", "qeelootto",
+        "hongera", "umeshinda", "zawadi",
+        "ku oriire", "ẹbun",
+        "barka da nasara", "kyautar",
+        "félicitations", "gagné", "prix",
+    ],
+    "impersonation_pattern": [
+        "telebirr", "cbe", "m-pesa", "mpesa", "bank", "mobile money",
+        "ቴሌብር", "ባንክ", "ባንኪ", "baankii", "baankete", "benki", "banki", "bancaire",
+    ],
+}
+

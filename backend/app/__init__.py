@@ -1,0 +1,2 @@
+"""ScamShield Africa backend package."""
+
